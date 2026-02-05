@@ -1,0 +1,90 @@
+[
+    {
+        "id":1,
+        "name":"Story Book",
+        "title":"lorem ipsum dolor sit amet consectetur adipisicing elit",
+        "price":60,
+        "category":"Free",
+        "image":"../../Book.jpg"
+    },
+    {
+        "id":2,
+        "name":"Comedy Book",
+        "title":"lorem ipsum dolor sit amet consectetur adipisicing elit",
+        "price":20,
+        "category":"Entertainment",
+        "image":"../../Book.jpg"
+    },
+    {
+        "id":3,
+        "name":"Sport Book",
+        "title":"lorem ipsum dolor sit amet consectetur adipisicing elit",
+        "price":90,
+        "category":"sport",
+        "image":"../../Book.jpg"
+    },
+    {
+        "id":4,
+        "name":"Music Book",
+        "title":"lorem ipsum dolor sit amet consectetur adipisicing elit",
+        "price":30,
+        "category":"song",
+        "image":"../../Book.jpg"
+    },
+    {
+        "id":5,
+        "name":"Food Book",
+        "title":"lorem ipsum dolor sit amet consectetur adipisicing elit",
+        "price":200,
+        "category":"Free",
+        "image":"../../Book.jpg"
+    },
+    {
+        "id":6,
+        "name":"Education Book",
+        "title":"lorem ipsum dolor sit amet consectetur adipisicing elit",
+        "price":300,
+        "category":"Education",
+        "image":"../../Book.jpg"
+    },
+    {
+        "id":7,
+        "name":"Psycology Book",
+        "title":"lorem ipsum dolor sit amet consectetur adipisicing elit",
+        "price":400,
+        "category":"psycology",
+        "image":"../../Book.jpg"
+    },
+    {
+        "id":8,
+        "name":"History Book",
+        "title":"lorem ipsum dolor sit amet consectetur adipisicing elit",
+        "price":90,
+        "category":"Free",
+        "image":"../../Book.jpg"
+    },
+    {
+        "id":9,
+        "name":"Horror Book",
+        "title":"lorem ipsum dolor sit amet consectetur adipisicing elit",
+        "price":300,
+        "category":"Free",
+        "image":"../../Book.jpg"
+    },
+    {
+        "id":10,
+        "name":"Adventure Book",
+        "title":"lorem ipsum dolor sit amet consectetur adipisicing elit",
+        "price":50,
+        "category":"Free",
+        "image":"../../Book.jpg"
+    },
+    {
+        "id":11,
+        "name":"Mistery Book",
+        "title":"lorem ipsum dolor sit amet consectetur adipisicing elit",
+        "price":70,
+        "category":"Free",
+        "image":"../../Book.jpg"
+    }
+]
